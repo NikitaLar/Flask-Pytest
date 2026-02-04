@@ -1,0 +1,36 @@
+##### GET
+GET http://127.0.0.1:5000/car/mark?mark="UAZ"
+
+#####
+GET http://127.0.0.1:5000/trying/text='WOwowOW!'
+
+
+#####
+POST http://127.0.0.1:5000/car/add
+Content-Type: application/json
+
+{
+  "mark": "UAZ",
+  "color": "black"
+}
+
+#####
+POST http://127.0.0.1:5000/submit
+Content-Type: application/json
+
+{
+  "name": "Nykolyan"
+}
+
+
+##### PUT
+PUT http://127.0.0.1:5000/car/update-color/mark?mark=UAZ
+Content-Type: application/json
+
+{
+  "color": "crimson"
+}
+
+
+##### DELETE
+DELETE http://127.0.0.1:5000/car/delete-by-mark/mark?mark="UAZ"
